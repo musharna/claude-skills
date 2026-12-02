@@ -5,6 +5,8 @@ Three general-purpose **rigor skills** for agentic coding in [Claude Code](https
 [![validate](https://github.com/musharna/claude-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/musharna/claude-skills/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> **No longer maintained (December 2026).** On Claude Opus 5.5, the two skills measured here showed no lift over the same model without them (results below), and the third, playwright-token-budget, was never measured. The plugin stays installable as it is but will get no further changes. For citation checks, ghostcite is also retired; use [paper-preflight](https://github.com/amos689/paper-preflight).
+
 These are reasoning-discipline skills, not domain tools. Each one counters a specific
 default failure mode of an LLM agent: jumping to a fix before finding the cause,
 asserting facts it can't ground, and burning tokens on raw browser screenshots.
