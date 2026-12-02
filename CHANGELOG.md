@@ -3,6 +3,13 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Deprecated
+
+- No longer maintained. The README opens with a note: no measured lift on Claude
+  Opus 5.5 for the two evaluated skills; the plugin stays installable as it is.
+
 ## [0.1.0] — 2026-06-08
 
 ### Added
